@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlignmentXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <AlignmentLists>
+    <Alignment>
+      <AlignmentId>1</AlignmentId>
+      <AlignmentName>Good</AlignmentName>
+      <AlignmentActiveYesNo>1</AlignmentActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:09:07.100</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:05:12.767</UpdateDate>
+    </Alignment>
+    <Alignment>
+      <AlignmentId>2</AlignmentId>
+      <AlignmentName>Bad</AlignmentName>
+      <AlignmentActiveYesNo>1</AlignmentActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:09:07.100</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:05:12.767</UpdateDate>
+    </Alignment>
+    <Alignment>
+      <AlignmentId>3</AlignmentId>
+      <AlignmentName>Neutral</AlignmentName>
+      <AlignmentActiveYesNo>1</AlignmentActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:09:07.100</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:05:12.767</UpdateDate>
+    </Alignment>
+    <Alignment>
+      <AlignmentId>4</AlignmentId>
+      <AlignmentName>N/A</AlignmentName>
+      <AlignmentActiveYesNo>1</AlignmentActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:09:07.100</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:05:12.767</UpdateDate>
+    </Alignment>
+  </AlignmentLists>
+</AlignmentXml>

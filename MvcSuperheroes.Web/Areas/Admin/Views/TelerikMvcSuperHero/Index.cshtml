@@ -1,0 +1,302 @@
+
+    @using Kendo.Mvc.UI
+
+    @{
+    ViewBag.Title = "Super Heros";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <section class="col-auto">
+    @Html.AntiForgeryToken()
+    @(Html.Kendo().Grid<MvcSuperheroes.Web.Areas.Admin.Models.SuperHeroViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+    columns.Bound(p => p.SuperHeroId).Filterable(false);
+columns.Bound(p => p.SuperHeroUserInfoStatusID);
+columns.Bound(p => p.SuperHeroUserInfoCompanyID);
+columns.Bound(p => p.SuperHero_name);
+columns.Bound(p => p.Full_name);
+columns.Bound(p => p.Gender_id);
+columns.Bound(p => p.Eye_colour_id);
+columns.Bound(p => p.Hair_colour_id);
+columns.Bound(p => p.Skin_colour_id);
+columns.Bound(p => p.Race_id);
+columns.Bound(p => p.Publisher_id);
+columns.Bound(p => p.Alignment_id);
+columns.Bound(p => p.Height_cm);
+columns.Bound(p => p.Weight_kg);
+columns.Bound(p => p.SuperHeroActiveYesNo).ClientTemplate("<input type='checkbox' #= SuperHeroActiveYesNo ? checked='checked' :'' # disabled='disabled'  />");
+
+    columns.Command(command =>
+    {
+    command.Edit();
+    command.Destroy();
+    }).Width(200);
+    })
+    .ToolBar(toolbar =>
+    {
+    toolbar.Create();
+    toolbar.Search();
+    })
+    .Editable(editable =>
+    {
+    editable.Mode(GridEditMode.PopUp);
+    })
+    .NoRecords(n => n.Template("No data available on current page. Current page is: #=this.dataSource.page()#"))
+    .Pageable(pageable => pageable
+    .Refresh(true)
+    .PageSizes(true)
+    .ButtonCount(5))
+    .Sortable()
+    .Scrollable()
+    .Filterable()
+    .Search(s =>
+    {
+    s.Field(o => o.SuperHeroId, "eq");
+s.Field(o => o.SuperHeroUserInfoStatusID, "gt");
+s.Field(o => o.SuperHeroUserInfoCompanyID, "gt");
+s.Field(o => o.SuperHero_name, "contains");
+s.Field(o => o.Full_name, "contains");
+s.Field(o => o.Gender_id, "gt");
+s.Field(o => o.Eye_colour_id, "gt");
+s.Field(o => o.Hair_colour_id, "gt");
+s.Field(o => o.Skin_colour_id, "gt");
+s.Field(o => o.Race_id, "gt");
+s.Field(o => o.Publisher_id, "gt");
+s.Field(o => o.Alignment_id, "gt");
+s.Field(o => o.Height_cm, "gt");
+s.Field(o => o.Weight_kg, "gt");
+
+
+    })
+    .HtmlAttributes(new { style = "height:680px;" })
+    .DataSource(dataSource => dataSource
+    .Ajax()
+    .PageSize(10)
+    .Events(events => {
+    events.Error("err_handler");
+    })
+    .Model(model =>
+    {
+    
+    model.Id(p => p.SuperHeroId);
+    model.Field(p => p.SuperHeroId).Editable(false);
+  
+
+    })
+    .Create(update => update.Action("EditingPopup_Create", "TelerikMvcSuperHero").Data("sendForgery"))
+    .Read(read => read.Action("EditingPopup_Read", "TelerikMvcSuperHero"))
+    .Update(update => update.Action("EditingPopup_Update", "TelerikMvcSuperHero").Data("sendForgery"))
+    .Destroy(update => update.Action("EditingPopup_Destroy", "TelerikMvcSuperHero").Data("sendForgery"))
+    )
+    )
+    </section>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <div>
+    <a href="@Url.Action("Index", "HomeInfo", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;Admin&nbsp;Info</a>
+    </div>
+    </main>
+    @section scripts {
+    <script type="text/javascript">
+
+    //register custom validation rules
+    $(document).ready(function () {
+    $.extend(true, kendo.ui.validator, {
+    rules: { // custom rules
+    
+    superheroidvalidation: function (input, params) {
+    if (input.is("[name='SuperHeroId']") && input.val() != "0") {
+    input.attr("data-superheroidvalidation-msg", "Super Hero Id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    superherouserinfostatusidvalidation: function (input, params) {
+    if (input.is("[name='SuperHeroUserInfoStatusID']") && input.val() != "0") {
+    input.attr("data-superherouserinfostatusidvalidation-msg", "Super Hero User Info Status ID cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    superherouserinfocompanyidvalidation: function (input, params) {
+    if (input.is("[name='SuperHeroUserInfoCompanyID']") && input.val() != "0") {
+    input.attr("data-superherouserinfocompanyidvalidation-msg", "Super Hero User Info Company ID cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    superhero_namevalidation: function (input, params) {
+    if (input.is("[name='SuperHero_name']") && input.val() != "") {
+    input.attr("data-superhero_namevalidation-msg", "Super Hero name cannot be null or empty or only have white space.");
+    return /^[a-zA-Z]/.test(input.val());
+    }
+    return true;
+    },
+  
+    full_namevalidation: function (input, params) {
+    if (input.is("[name='Full_name']") && input.val() != "") {
+    input.attr("data-full_namevalidation-msg", "Full name cannot be null or empty or only have white space.");
+    return /^[a-zA-Z]/.test(input.val());
+    }
+    return true;
+    },
+  
+    gender_idvalidation: function (input, params) {
+    if (input.is("[name='Gender_id']") && input.val() != "0") {
+    input.attr("data-gender_idvalidation-msg", "Gender id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    eye_colour_idvalidation: function (input, params) {
+    if (input.is("[name='Eye_colour_id']") && input.val() != "0") {
+    input.attr("data-eye_colour_idvalidation-msg", "Eye colour id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    hair_colour_idvalidation: function (input, params) {
+    if (input.is("[name='Hair_colour_id']") && input.val() != "0") {
+    input.attr("data-hair_colour_idvalidation-msg", "Hair colour id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    skin_colour_idvalidation: function (input, params) {
+    if (input.is("[name='Skin_colour_id']") && input.val() != "0") {
+    input.attr("data-skin_colour_idvalidation-msg", "Skin colour id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    race_idvalidation: function (input, params) {
+    if (input.is("[name='Race_id']") && input.val() != "0") {
+    input.attr("data-race_idvalidation-msg", "Race id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    publisher_idvalidation: function (input, params) {
+    if (input.is("[name='Publisher_id']") && input.val() != "0") {
+    input.attr("data-publisher_idvalidation-msg", "Publisher id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    alignment_idvalidation: function (input, params) {
+    if (input.is("[name='Alignment_id']") && input.val() != "0") {
+    input.attr("data-alignment_idvalidation-msg", "Alignment id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    height_cmvalidation: function (input, params) {
+    if (input.is("[name='Height_cm']") && input.val() != "0") {
+    input.attr("data-height_cmvalidation-msg", "Height cm cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    weight_kgvalidation: function (input, params) {
+    if (input.is("[name='Weight_kg']") && input.val() != "0") {
+    input.attr("data-weight_kgvalidation-msg", "Weight kg cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    }
+
+    },
+    messages: { //custom rules messages
+    
+    superheroidvalidation: function (input) {
+    return input.attr("data-val-superheroidvalidation");
+    },
+  
+    superherouserinfostatusidvalidation: function (input) {
+    return input.attr("data-val-superherouserinfostatusidvalidation");
+    },
+  
+    superherouserinfocompanyidvalidation: function (input) {
+    return input.attr("data-val-superherouserinfocompanyidvalidation");
+    },
+  
+    superhero_namevalidation: function (input) {
+    return input.attr("data-val-superhero_namevalidation");
+    },
+  
+    full_namevalidation: function (input) {
+    return input.attr("data-val-full_namevalidation");
+    },
+  
+    gender_idvalidation: function (input) {
+    return input.attr("data-val-gender_idvalidation");
+    },
+  
+    eye_colour_idvalidation: function (input) {
+    return input.attr("data-val-eye_colour_idvalidation");
+    },
+  
+    hair_colour_idvalidation: function (input) {
+    return input.attr("data-val-hair_colour_idvalidation");
+    },
+  
+    skin_colour_idvalidation: function (input) {
+    return input.attr("data-val-skin_colour_idvalidation");
+    },
+  
+    race_idvalidation: function (input) {
+    return input.attr("data-val-race_idvalidation");
+    },
+  
+    publisher_idvalidation: function (input) {
+    return input.attr("data-val-publisher_idvalidation");
+    },
+  
+    alignment_idvalidation: function (input) {
+    return input.attr("data-val-alignment_idvalidation");
+    },
+  
+    height_cmvalidation: function (input) {
+    return input.attr("data-val-height_cmvalidation");
+    },
+  
+    weight_kgvalidation: function (input) {
+    return input.attr("data-val-weight_kgvalidation");
+    }
+    }
+    });
+    });
+
+    function sendForgery() {
+    return kendo.antiForgeryTokens();
+    }
+
+    function err_handler(e) {
+    error_handler(e);
+    }
+
+    </script>
+    }
+
+  

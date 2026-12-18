@@ -1,0 +1,69 @@
+
+    @model MvcSuperheroes.Web.Areas.Admin.Models.SuperHeroApproveViewModel
+    @{
+    ViewBag.Title = "Super Hero Approve Details";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroApproveID):
+    </div>
+    <div class="col-auto">
+    <b>@Model.SuperHeroApproveID</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroId):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.SuperHeroId)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.UserInfoID):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.UserInfoID)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.UserInfoJobTitle):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.UserInfoJobTitle)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <div>
+    <a href="@Url.Action("Index", "SuperHeroApprove", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;List</a>&nbsp;
+    </div>
+    </main>
+  

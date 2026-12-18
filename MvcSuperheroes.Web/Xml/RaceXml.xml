@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RaceXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <RaceLists>
+    <Race>
+      <RaceId>1</RaceId>
+      <RaceName>-</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>2</RaceId>
+      <RaceName>Alien</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>3</RaceId>
+      <RaceName>Alpha</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>4</RaceId>
+      <RaceName>Amazon</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>5</RaceId>
+      <RaceName>Android</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>6</RaceId>
+      <RaceName>Animal</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>7</RaceId>
+      <RaceName>Asgardian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>8</RaceId>
+      <RaceName>Atlantean</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>9</RaceId>
+      <RaceName>Bizarro</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>10</RaceId>
+      <RaceName>Bolovaxian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>11</RaceId>
+      <RaceName>Clone</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>12</RaceId>
+      <RaceName>Cosmic Entity</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>13</RaceId>
+      <RaceName>Cyborg</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>14</RaceId>
+      <RaceName>Czarnian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>15</RaceId>
+      <RaceName>Dathomirian Zabrak</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>16</RaceId>
+      <RaceName>Demi-God</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>17</RaceId>
+      <RaceName>Demon</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>18</RaceId>
+      <RaceName>Eternal</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>19</RaceId>
+      <RaceName>Flora Colossus</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>20</RaceId>
+      <RaceName>Frost Giant</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>21</RaceId>
+      <RaceName>God / Eternal</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>22</RaceId>
+      <RaceName>Gorilla</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>23</RaceId>
+      <RaceName>Gungan</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>24</RaceId>
+      <RaceName>Human</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>25</RaceId>
+      <RaceName>Human / Altered</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>26</RaceId>
+      <RaceName>Human / Clone</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>27</RaceId>
+      <RaceName>Human / Cosmic</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>28</RaceId>
+      <RaceName>Human / Radiation</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>29</RaceId>
+      <RaceName>Human-Kree</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>30</RaceId>
+      <RaceName>Human-Spartoi</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>31</RaceId>
+      <RaceName>Human-Vulcan</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>32</RaceId>
+      <RaceName>Human-Vuldarian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>33</RaceId>
+      <RaceName>Icthyo Sapien</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>34</RaceId>
+      <RaceName>Inhuman</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>35</RaceId>
+      <RaceName>Kakarantharaian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>36</RaceId>
+      <RaceName>Korugaran</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>37</RaceId>
+      <RaceName>Kryptonian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>38</RaceId>
+      <RaceName>Luphomoid</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>39</RaceId>
+      <RaceName>Maiar</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>40</RaceId>
+      <RaceName>Martian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>41</RaceId>
+      <RaceName>Metahuman</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>42</RaceId>
+      <RaceName>Mutant</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>43</RaceId>
+      <RaceName>Mutant / Clone</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>44</RaceId>
+      <RaceName>New God</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>45</RaceId>
+      <RaceName>Neyaphem</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>46</RaceId>
+      <RaceName>Parademon</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>47</RaceId>
+      <RaceName>Planet</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>48</RaceId>
+      <RaceName>Rodian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>49</RaceId>
+      <RaceName>Saiyan</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>50</RaceId>
+      <RaceName>Spartoi</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>51</RaceId>
+      <RaceName>Strontian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>52</RaceId>
+      <RaceName>Symbiote</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>53</RaceId>
+      <RaceName>Talokite</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>54</RaceId>
+      <RaceName>Tamaranean</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>55</RaceId>
+      <RaceName>Ungaran</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>56</RaceId>
+      <RaceName>Vampire</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>57</RaceId>
+      <RaceName>Xenomorph XX121</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>58</RaceId>
+      <RaceName>Yautja</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>59</RaceId>
+      <RaceName>Yoda's species</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>60</RaceId>
+      <RaceName>Zen-Whoberian</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+    <Race>
+      <RaceId>61</RaceId>
+      <RaceName>Zombie</RaceName>
+      <RaceActiveYesNo>1</RaceActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:24:41.333</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:24:19.197</UpdateDate>
+    </Race>
+  </RaceLists>
+</RaceXml>

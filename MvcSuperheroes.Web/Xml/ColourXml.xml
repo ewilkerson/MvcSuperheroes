@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ColourXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <ColourLists>
+    <Colour>
+      <ColourId>1</ColourId>
+      <ColourName>No Colour</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>2</ColourId>
+      <ColourName>Amber</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>3</ColourId>
+      <ColourName>Auburn</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>4</ColourId>
+      <ColourName>Black</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>5</ColourId>
+      <ColourName>Black/Blue</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>6</ColourId>
+      <ColourName>Blond</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>7</ColourId>
+      <ColourName>Blue</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>8</ColourId>
+      <ColourName>Blue/White</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>9</ColourId>
+      <ColourName>Brown</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>10</ColourId>
+      <ColourName>Brown/Black</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>11</ColourId>
+      <ColourName>Brown/White</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>12</ColourId>
+      <ColourName>Gold</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>13</ColourId>
+      <ColourName>Grey</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>14</ColourId>
+      <ColourName>Green</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>15</ColourId>
+      <ColourName>Green/Blue</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>16</ColourId>
+      <ColourName>Hazel</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>17</ColourId>
+      <ColourName>Indigo</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>18</ColourId>
+      <ColourName>Magenta</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>19</ColourId>
+      <ColourName>Orange</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>20</ColourId>
+      <ColourName>Orange/White</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>21</ColourId>
+      <ColourName>Pink</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>22</ColourId>
+      <ColourName>Purple</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>23</ColourId>
+      <ColourName>Red</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>24</ColourId>
+      <ColourName>Red/Black</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>25</ColourId>
+      <ColourName>Red/Grey</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>26</ColourId>
+      <ColourName>Red/Orange</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>27</ColourId>
+      <ColourName>Red/White</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>28</ColourId>
+      <ColourName>Silver</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>29</ColourId>
+      <ColourName>Strawberry Blond</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>30</ColourId>
+      <ColourName>Violet</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>31</ColourId>
+      <ColourName>White</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>32</ColourId>
+      <ColourName>White/Red</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>33</ColourId>
+      <ColourName>Yellow</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>34</ColourId>
+      <ColourName>Yellow/Blue</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+    <Colour>
+      <ColourId>35</ColourId>
+      <ColourName>Yellow/Red</ColourName>
+      <ColourActiveYesNo>1</ColourActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:55:18.810</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:54:37.247</UpdateDate>
+    </Colour>
+  </ColourLists>
+</ColourXml>

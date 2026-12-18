@@ -1,0 +1,201 @@
+
+    @model MvcSuperheroes.Web.Areas.Admin.Models.SuperHeroViewModel
+    @{
+    ViewBag.Title = "TelerikMvc2 Super Hero Details";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroId):
+    </div>
+    <div class="col-auto">
+    <b>@Model.SuperHeroId</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroUserInfoStatusID):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.SuperHeroUserInfoStatusID)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroUserInfoCompanyID):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.SuperHeroUserInfoCompanyID)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHero_name):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.SuperHero_name)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Full_name):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Full_name)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Gender_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Gender_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Eye_colour_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Eye_colour_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Hair_colour_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Hair_colour_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Skin_colour_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Skin_colour_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Race_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Race_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Publisher_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Publisher_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Alignment_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Alignment_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Height_cm):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Height_cm)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Weight_kg):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Weight_kg)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.SuperHeroActiveYesNo):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.SuperHeroActiveYesNo)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <div>
+    <a href="@Url.Action("Index", "TelerikMvc2SuperHero", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;List</a>&nbsp;
+    </div>
+    </main>
+  

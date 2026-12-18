@@ -1,0 +1,179 @@
+
+    @model IEnumerable<MvcSuperheroes.Web.Areas.Admin.Models.HeroAttributeViewModel>
+    @{
+    ViewBag.Title = "TelerikMvc2 Hero Attributes";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <div>
+    <a href="@Url.Action("Create", "TelerikMvc2HeroAttribute", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-plus-square"></i>&nbsp;Add New</a>
+    </div>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <section class="col-auto">
+    <div class="table-responsive">
+    <table id="heroAttribute-data-table" class="display" style="width: 100%">
+    <thead>
+    <tr>
+    
+    <th>
+    @Html.DisplayNameFor(model => model.HeroAttributeId)
+    </th>
+  
+
+    <th>
+    @Html.DisplayNameFor(model => model.Hero_id)
+    </th>
+  
+
+    <th>
+    @Html.DisplayNameFor(model => model.Attribute_id)
+    </th>
+  
+
+    <th>
+    @Html.DisplayNameFor(model => model.Attribute_value)
+    </th>
+  
+
+    <th>
+    @Html.DisplayNameFor(model => model.HeroAttributeActiveYesNo)
+    </th>
+  
+
+    <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model) {
+    <tr>
+    
+    <td>
+    @item.HeroAttributeId
+    </td>
+  
+
+    <td>
+    @Html.DisplayFor(modelItem => item.Hero_id)
+    </td>
+  
+
+    <td>
+    @Html.DisplayFor(modelItem => item.Attribute_id)
+    </td>
+  
+
+    <td>
+    @Html.DisplayFor(modelItem => item.Attribute_value)
+    </td>
+  
+
+    <td>
+    @Html.DisplayFor(modelItem => item.HeroAttributeActiveYesNo)
+    </td>
+  
+
+    <td>
+    
+    <span style="white-space: nowrap;">
+    <a href="@Url.Action("Details", "TelerikMvc2HeroAttribute", new { area = "Admin", id = item.HeroAttributeId })" class="btn btn-success"><i class="bi bi-card-list"></i>&nbsp;Details</a>&nbsp;
+    <a href="@Url.Action("Edit", "TelerikMvc2HeroAttribute", new { area = "Admin", id = item.HeroAttributeId })" class="btn btn-success"><i class="bi bi-pencil-square"></i>&nbsp;Edit</a>&nbsp;
+    <a href="#" id="ButtonDelete@(item.HeroAttributeId)" itemid="@(item.HeroAttributeId)" class="delete btn btn-success"><i class="bi bi-trash3"></i>&nbsp;Delete</a>
+    </span>
+  
+
+    </td>
+    </tr>
+    }
+    </tbody>
+    </table>
+    </div>
+    </section>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <div>
+    <a href="@Url.Action("Index", "HomeInfo", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;Admin&nbsp;Info</a>
+    </div>
+    </main>
+    @section scripts {
+    <script>
+    $(document).ready(function () {
+
+    $('#heroAttribute-data-table').DataTable({
+    pagingType: 'full_numbers',
+    scrollX: true,
+    ordering: false
+    });
+
+    $("a[id^='ButtonDelete']").on("click",function () {
+
+    if (confirm("Do you want to delete?")) {
+
+    var id = $(this).attr("itemid");
+
+    if (Number(id)) {
+
+    $.ajax({
+    type: "POST",
+    url: '@Url.Action("Delete", "TelerikMvc2HeroAttribute", new { area = "Admin" })',
+    data: JSON.stringify({ "id": id }),
+    contentType: "application/json; charset=utf-8",
+    dataType: "json"
+    }).done(function (data) {
+    if (data.success) {
+    location.reload();
+    } else {
+    alert(data.message);
+    }
+    }).fail(function (jqXHR, textStatus, errorThrown) {
+    var msgErr = "Request failed: " + textStatus + " and " + errorThrown + "." +
+    "\r\n\r\n" + jqXHR.responseText
+    alert(msgErr);
+    console.log(msgErr);
+    });
+
+    } else {
+    alert("id cannot be zero.");
+    }
+
+    } else {
+    event.preventDefault();
+    }
+
+
+    });
+    });
+    </script>
+
+    @{
+    MvcHtmlString msgHtml = new MvcHtmlString(String.Empty);
+
+    if (TempData["Msg"] != null && TempData.ContainsKey("Msg"))
+    {
+    string tempD = (string)TempData["Msg"];
+    msgHtml = new MvcHtmlString(tempD);
+    }
+    }
+    @if (!MvcHtmlString.IsNullOrEmpty(msgHtml))
+    {
+    <text>
+    <script>
+    $(document).ready(function () {
+    displayAlert("@msgHtml");
+    });
+    </script>
+    </text>
+    }
+
+    }
+
+  

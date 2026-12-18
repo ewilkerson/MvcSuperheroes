@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AttributeXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <AttributeLists>
+    <Attribute>
+      <AttributeId>1</AttributeId>
+      <AttributeName>Intelligence</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+    <Attribute>
+      <AttributeId>2</AttributeId>
+      <AttributeName>Strength</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+    <Attribute>
+      <AttributeId>3</AttributeId>
+      <AttributeName>Speed</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+    <Attribute>
+      <AttributeId>4</AttributeId>
+      <AttributeName>Durability</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+    <Attribute>
+      <AttributeId>5</AttributeId>
+      <AttributeName>Power</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+    <Attribute>
+      <AttributeId>6</AttributeId>
+      <AttributeName>Combat</AttributeName>
+      <AttributeActiveYesNo>1</AttributeActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T20:42:49.480</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T20:13:00.820</UpdateDate>
+    </Attribute>
+  </AttributeLists>
+</AttributeXml>

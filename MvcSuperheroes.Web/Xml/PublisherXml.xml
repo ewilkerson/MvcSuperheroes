@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PublisherXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <PublisherLists>
+    <Publisher>
+      <PublisherId>1</PublisherId>
+      <Publisher_name></Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>2</PublisherId>
+      <Publisher_name>ABC Studios</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>3</PublisherId>
+      <Publisher_name>Dark Horse Comics</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>4</PublisherId>
+      <Publisher_name>DC Comics</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>5</PublisherId>
+      <Publisher_name>George Lucas</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>6</PublisherId>
+      <Publisher_name>Hanna-Barbera</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>7</PublisherId>
+      <Publisher_name>HarperCollins</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>8</PublisherId>
+      <Publisher_name>Icon Comics</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>9</PublisherId>
+      <Publisher_name>IDW Publishing</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>10</PublisherId>
+      <Publisher_name>Image Comics</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>11</PublisherId>
+      <Publisher_name>J. K. Rowling</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>12</PublisherId>
+      <Publisher_name>J. R. R. Tolkien</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>13</PublisherId>
+      <Publisher_name>Marvel Comics</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>14</PublisherId>
+      <Publisher_name>Microsoft</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>15</PublisherId>
+      <Publisher_name>NBC - Heroes</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>16</PublisherId>
+      <Publisher_name>Rebellion</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>17</PublisherId>
+      <Publisher_name>Shueisha</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>18</PublisherId>
+      <Publisher_name>Sony Pictures</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>19</PublisherId>
+      <Publisher_name>South Park</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>20</PublisherId>
+      <Publisher_name>Star Trek</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>21</PublisherId>
+      <Publisher_name>SyFy</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>22</PublisherId>
+      <Publisher_name>Team Epic TV</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>23</PublisherId>
+      <Publisher_name>Titan Books</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>24</PublisherId>
+      <Publisher_name>Universal Studios</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+    <Publisher>
+      <PublisherId>25</PublisherId>
+      <Publisher_name>Wildstorm</Publisher_name>
+      <PublisherActiveYesNo>1</PublisherActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:45:08.650</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:44:29.033</UpdateDate>
+    </Publisher>
+  </PublisherLists>
+</PublisherXml>

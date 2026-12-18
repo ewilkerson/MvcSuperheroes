@@ -1,0 +1,134 @@
+
+    @using Kendo.Mvc.UI
+
+    @{
+    ViewBag.Title = "Super Powers";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <section class="col-auto">
+    @Html.AntiForgeryToken()
+    @(Html.Kendo().Grid<MvcSuperheroes.Web.Areas.Admin.Models.SuperPowerViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+    columns.Bound(p => p.SuperPowerId).Filterable(false);
+columns.Bound(p => p.Power_name);
+columns.Bound(p => p.SuperPowerActiveYesNo).ClientTemplate("<input type='checkbox' #= SuperPowerActiveYesNo ? checked='checked' :'' # disabled='disabled'  />");
+
+    columns.Command(command =>
+    {
+    command.Edit();
+    command.Destroy();
+    }).Width(200);
+    })
+    .ToolBar(toolbar =>
+    {
+    toolbar.Create();
+    toolbar.Search();
+    })
+    .Editable(editable =>
+    {
+    editable.Mode(GridEditMode.PopUp);
+    })
+    .NoRecords(n => n.Template("No data available on current page. Current page is: #=this.dataSource.page()#"))
+    .Pageable(pageable => pageable
+    .Refresh(true)
+    .PageSizes(true)
+    .ButtonCount(5))
+    .Sortable()
+    .Scrollable()
+    .Filterable()
+    .Search(s =>
+    {
+    s.Field(o => o.SuperPowerId, "eq");
+s.Field(o => o.Power_name, "contains");
+
+
+    })
+    .HtmlAttributes(new { style = "height:680px;" })
+    .DataSource(dataSource => dataSource
+    .Ajax()
+    .PageSize(10)
+    .Events(events => {
+    events.Error("err_handler");
+    })
+    .Model(model =>
+    {
+    
+    model.Id(p => p.SuperPowerId);
+    model.Field(p => p.SuperPowerId).Editable(false);
+  
+
+    })
+    .Create(update => update.Action("EditingPopup_Create", "TelerikMvcSuperPower").Data("sendForgery"))
+    .Read(read => read.Action("EditingPopup_Read", "TelerikMvcSuperPower"))
+    .Update(update => update.Action("EditingPopup_Update", "TelerikMvcSuperPower").Data("sendForgery"))
+    .Destroy(update => update.Action("EditingPopup_Destroy", "TelerikMvcSuperPower").Data("sendForgery"))
+    )
+    )
+    </section>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <div>
+    <a href="@Url.Action("Index", "HomeInfo", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;Admin&nbsp;Info</a>
+    </div>
+    </main>
+    @section scripts {
+    <script type="text/javascript">
+
+    //register custom validation rules
+    $(document).ready(function () {
+    $.extend(true, kendo.ui.validator, {
+    rules: { // custom rules
+    
+    superpoweridvalidation: function (input, params) {
+    if (input.is("[name='SuperPowerId']") && input.val() != "0") {
+    input.attr("data-superpoweridvalidation-msg", "Super Power Id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    power_namevalidation: function (input, params) {
+    if (input.is("[name='Power_name']") && input.val() != "") {
+    input.attr("data-power_namevalidation-msg", "Power name cannot be null or empty or only have white space.");
+    return /^[a-zA-Z]/.test(input.val());
+    }
+    return true;
+    }
+
+    },
+    messages: { //custom rules messages
+    
+    superpoweridvalidation: function (input) {
+    return input.attr("data-val-superpoweridvalidation");
+    },
+  
+    power_namevalidation: function (input) {
+    return input.attr("data-val-power_namevalidation");
+    }
+    }
+    });
+    });
+
+    function sendForgery() {
+    return kendo.antiForgeryTokens();
+    }
+
+    function err_handler(e) {
+    error_handler(e);
+    }
+
+    </script>
+    }
+
+  

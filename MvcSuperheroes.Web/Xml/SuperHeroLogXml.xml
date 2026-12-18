@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SuperHeroLogXml xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SuperHeroLogLists>
+    <SuperHeroLog>
+      <CreateDate>2025-04-28T21:14:00.5347071-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-28T21:14:00.5347071-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>4</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Created</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-28T21:14:09.2187413-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-28T21:14:09.2187413-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>5</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Signed</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-28T21:15:18.2004623-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-28T21:15:18.2004623-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>6</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Approved</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-28T21:15:36.2137428-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-28T21:15:36.2137428-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>7</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Rejected</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-29T17:51:20.5835062-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-29T17:51:20.5835062-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>8</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Signed</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-21T20:31:43.2794396-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-21T20:31:43.2794396-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>1</SuperHeroLogID>
+      <SuperHeroId>10</SuperHeroId>
+      <LogMessage>Created</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-21T20:32:14.1680947-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-21T20:32:14.1680947-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>2</SuperHeroLogID>
+      <SuperHeroId>10</SuperHeroId>
+      <LogMessage>Signed</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-21T20:32:30.6626142-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-21T20:32:30.6626142-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>3</SuperHeroLogID>
+      <SuperHeroId>10</SuperHeroId>
+      <LogMessage>Unsigned</LogMessage>
+    </SuperHeroLog>
+    <SuperHeroLog>
+      <CreateDate>2025-04-29T17:51:29.6875381-04:00</CreateDate>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <UpdateDate>2025-04-29T17:51:29.6875381-04:00</UpdateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <SuperHeroLogID>9</SuperHeroLogID>
+      <SuperHeroId>1</SuperHeroId>
+      <LogMessage>Unsigned</LogMessage>
+    </SuperHeroLog>
+  </SuperHeroLogLists>
+</SuperHeroLogXml>

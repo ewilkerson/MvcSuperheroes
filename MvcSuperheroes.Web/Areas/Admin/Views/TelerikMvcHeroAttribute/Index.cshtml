@@ -1,0 +1,162 @@
+
+    @using Kendo.Mvc.UI
+
+    @{
+    ViewBag.Title = "Hero Attributes";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <section class="col-auto">
+    @Html.AntiForgeryToken()
+    @(Html.Kendo().Grid<MvcSuperheroes.Web.Areas.Admin.Models.HeroAttributeViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+    columns.Bound(p => p.HeroAttributeId).Filterable(false);
+columns.Bound(p => p.Hero_id);
+columns.Bound(p => p.Attribute_id);
+columns.Bound(p => p.Attribute_value);
+columns.Bound(p => p.HeroAttributeActiveYesNo).ClientTemplate("<input type='checkbox' #= HeroAttributeActiveYesNo ? checked='checked' :'' # disabled='disabled'  />");
+
+    columns.Command(command =>
+    {
+    command.Edit();
+    command.Destroy();
+    }).Width(200);
+    })
+    .ToolBar(toolbar =>
+    {
+    toolbar.Create();
+    toolbar.Search();
+    })
+    .Editable(editable =>
+    {
+    editable.Mode(GridEditMode.PopUp);
+    })
+    .NoRecords(n => n.Template("No data available on current page. Current page is: #=this.dataSource.page()#"))
+    .Pageable(pageable => pageable
+    .Refresh(true)
+    .PageSizes(true)
+    .ButtonCount(5))
+    .Sortable()
+    .Scrollable()
+    .Filterable()
+    .Search(s =>
+    {
+    s.Field(o => o.HeroAttributeId, "eq");
+s.Field(o => o.Hero_id, "gt");
+s.Field(o => o.Attribute_id, "gt");
+s.Field(o => o.Attribute_value, "gt");
+
+
+    })
+    .HtmlAttributes(new { style = "height:680px;" })
+    .DataSource(dataSource => dataSource
+    .Ajax()
+    .PageSize(10)
+    .Events(events => {
+    events.Error("err_handler");
+    })
+    .Model(model =>
+    {
+    
+    model.Id(p => p.HeroAttributeId);
+    model.Field(p => p.HeroAttributeId).Editable(false);
+  
+
+    })
+    .Create(update => update.Action("EditingPopup_Create", "TelerikMvcHeroAttribute").Data("sendForgery"))
+    .Read(read => read.Action("EditingPopup_Read", "TelerikMvcHeroAttribute"))
+    .Update(update => update.Action("EditingPopup_Update", "TelerikMvcHeroAttribute").Data("sendForgery"))
+    .Destroy(update => update.Action("EditingPopup_Destroy", "TelerikMvcHeroAttribute").Data("sendForgery"))
+    )
+    )
+    </section>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <div>
+    <a href="@Url.Action("Index", "HomeInfo", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;Admin&nbsp;Info</a>
+    </div>
+    </main>
+    @section scripts {
+    <script type="text/javascript">
+
+    //register custom validation rules
+    $(document).ready(function () {
+    $.extend(true, kendo.ui.validator, {
+    rules: { // custom rules
+    
+    heroattributeidvalidation: function (input, params) {
+    if (input.is("[name='HeroAttributeId']") && input.val() != "0") {
+    input.attr("data-heroattributeidvalidation-msg", "Hero Attribute Id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    hero_idvalidation: function (input, params) {
+    if (input.is("[name='Hero_id']") && input.val() != "0") {
+    input.attr("data-hero_idvalidation-msg", "Hero id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    attribute_idvalidation: function (input, params) {
+    if (input.is("[name='Attribute_id']") && input.val() != "0") {
+    input.attr("data-attribute_idvalidation-msg", "Attribute id cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    },
+  
+    attribute_valuevalidation: function (input, params) {
+    if (input.is("[name='Attribute_value']") && input.val() != "0") {
+    input.attr("data-attribute_valuevalidation-msg", "Attribute value cannot be zero.");
+    return parseInt(input.val());
+    }
+    return true;
+    }
+
+    },
+    messages: { //custom rules messages
+    
+    heroattributeidvalidation: function (input) {
+    return input.attr("data-val-heroattributeidvalidation");
+    },
+  
+    hero_idvalidation: function (input) {
+    return input.attr("data-val-hero_idvalidation");
+    },
+  
+    attribute_idvalidation: function (input) {
+    return input.attr("data-val-attribute_idvalidation");
+    },
+  
+    attribute_valuevalidation: function (input) {
+    return input.attr("data-val-attribute_valuevalidation");
+    }
+    }
+    });
+    });
+
+    function sendForgery() {
+    return kendo.antiForgeryTokens();
+    }
+
+    function err_handler(e) {
+    error_handler(e);
+    }
+
+    </script>
+    }
+
+  

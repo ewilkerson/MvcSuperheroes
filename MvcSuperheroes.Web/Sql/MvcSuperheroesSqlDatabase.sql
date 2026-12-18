@@ -1,0 +1,237 @@
+
+    USE [master]
+    GO
+
+    /****** Object:  Database [Log4Exception]    Script Date: 12/18/2026 4:42:51 PM ******/
+    DROP DATABASE [Log4Exception]
+    GO
+
+    /****** Object:  Database [Log4Exception]    Script Date: 12/18/2026 4:42:51 PM ******/
+    CREATE DATABASE [Log4Exception]
+    CONTAINMENT = NONE
+    ON  PRIMARY
+    ( NAME = N'Log4Exception', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\Log4Exception.mdf' , SIZE = 73728KB , MAXSIZE = UNLIMITED, FILEGROWTH = 65536KB )
+    LOG ON
+    ( NAME = N'Log4Exception_log', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\Log4Exception_log.ldf' , SIZE = 73728KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
+    WITH CATALOG_COLLATION = DATABASE_DEFAULT
+    GO
+
+    IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))
+    begin
+    EXEC [Log4Exception].[dbo].[sp_fulltext_database] @action = 'enable'
+    end
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ANSI_NULL_DEFAULT OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ANSI_NULLS OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ANSI_PADDING OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ANSI_WARNINGS OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ARITHABORT OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET AUTO_CLOSE OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET AUTO_SHRINK OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET AUTO_UPDATE_STATISTICS ON
+    GO
+
+    ALTER DATABASE [Log4Exception] SET CURSOR_CLOSE_ON_COMMIT OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET CURSOR_DEFAULT  GLOBAL
+    GO
+
+    ALTER DATABASE [Log4Exception] SET CONCAT_NULL_YIELDS_NULL OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET NUMERIC_ROUNDABORT OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET QUOTED_IDENTIFIER OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET RECURSIVE_TRIGGERS OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET  DISABLE_BROKER
+    GO
+
+    ALTER DATABASE [Log4Exception] SET AUTO_UPDATE_STATISTICS_ASYNC OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET DATE_CORRELATION_OPTIMIZATION OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET TRUSTWORTHY OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ALLOW_SNAPSHOT_ISOLATION OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET PARAMETERIZATION SIMPLE
+    GO
+
+    ALTER DATABASE [Log4Exception] SET READ_COMMITTED_SNAPSHOT OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET HONOR_BROKER_PRIORITY OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET RECOVERY FULL
+    GO
+
+    ALTER DATABASE [Log4Exception] SET  MULTI_USER
+    GO
+
+    ALTER DATABASE [Log4Exception] SET PAGE_VERIFY CHECKSUM
+    GO
+
+    ALTER DATABASE [Log4Exception] SET DB_CHAINING OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET FILESTREAM( NON_TRANSACTED_ACCESS = OFF )
+    GO
+
+    ALTER DATABASE [Log4Exception] SET TARGET_RECOVERY_TIME = 60 SECONDS
+    GO
+
+    ALTER DATABASE [Log4Exception] SET DELAYED_DURABILITY = DISABLED
+    GO
+
+    ALTER DATABASE [Log4Exception] SET ACCELERATED_DATABASE_RECOVERY = OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET QUERY_STORE = OFF
+    GO
+
+    ALTER DATABASE [Log4Exception] SET  READ_WRITE
+    GO
+
+    /****** Object:  Database [SuperheroesDb]    Script Date: 12/18/2026 4:42:51 PM ******/
+    DROP DATABASE [SuperheroesDb]
+    GO
+
+    /****** Object:  Database [SuperheroesDb]    Script Date: 12/18/2026 4:42:51 PM ******/
+    CREATE DATABASE [SuperheroesDb]
+    CONTAINMENT = NONE
+    ON  PRIMARY
+    ( NAME = N'SuperheroesDb', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\SuperheroesDb.mdf' , SIZE = 73728KB , MAXSIZE = UNLIMITED, FILEGROWTH = 65536KB )
+    LOG ON
+    ( NAME = N'SuperheroesDb_log', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA\SuperheroesDb_log.ldf' , SIZE = 139264KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
+    WITH CATALOG_COLLATION = DATABASE_DEFAULT
+    GO
+
+    IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))
+    begin
+    EXEC [SuperheroesDb].[dbo].[sp_fulltext_database] @action = 'enable'
+    end
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ANSI_NULL_DEFAULT OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ANSI_NULLS OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ANSI_PADDING OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ANSI_WARNINGS OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ARITHABORT OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET AUTO_CLOSE OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET AUTO_SHRINK OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET AUTO_UPDATE_STATISTICS ON
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET CURSOR_CLOSE_ON_COMMIT OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET CURSOR_DEFAULT  GLOBAL
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET CONCAT_NULL_YIELDS_NULL OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET NUMERIC_ROUNDABORT OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET QUOTED_IDENTIFIER OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET RECURSIVE_TRIGGERS OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET  DISABLE_BROKER
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET AUTO_UPDATE_STATISTICS_ASYNC OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET DATE_CORRELATION_OPTIMIZATION OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET TRUSTWORTHY OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ALLOW_SNAPSHOT_ISOLATION OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET PARAMETERIZATION SIMPLE
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET READ_COMMITTED_SNAPSHOT OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET HONOR_BROKER_PRIORITY OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET RECOVERY FULL
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET  MULTI_USER
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET PAGE_VERIFY CHECKSUM
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET DB_CHAINING OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET FILESTREAM( NON_TRANSACTED_ACCESS = OFF )
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET TARGET_RECOVERY_TIME = 60 SECONDS
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET DELAYED_DURABILITY = DISABLED
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET ACCELERATED_DATABASE_RECOVERY = OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET QUERY_STORE = OFF
+    GO
+
+    ALTER DATABASE [SuperheroesDb] SET  READ_WRITE
+    GO
+
+  

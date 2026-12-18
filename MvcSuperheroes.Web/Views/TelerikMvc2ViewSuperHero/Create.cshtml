@@ -1,0 +1,265 @@
+
+@using Kendo.Mvc.UI
+@using System.Collections
+@model MvcSuperheroes.Web.Models.ViewSuperHeroViewModel
+@{
+    ViewBag.Title = "TelerikMvc2 View Super Hero Create";
+}
+<main aria-labelledby="title">
+    <section class="row">
+        <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+        <br />
+    </section>
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+        <div>
+            @Html.ValidationSummary(true, "You must enter a value in the following fields:", new { @class = "text-bg-danger p-3" })
+        </div>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            @Html.HiddenFor(model => model.SuperHeroId)
+        </section>
+
+
+        <section class="row">
+            @Html.HiddenFor(model => model.SuperHeroUserInfoStatusID)
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.SuperHeroUserInfoCompanyID)
+                @Html.LabelFor(model => model.SuperHeroUserInfoCompanyID, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.UserInfoCompanyIDString).BindTo(new SelectList((IEnumerable)ViewData["userInfoUserInfoCompanyXrefLists"], "UserInfoCompanyID", "UserInfoCompanyName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.LabelFor(model => model.SuperHero_name, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @(Html.Kendo().TextAreaFor(model => model.SuperHero_name).Rows(5).Cols(100).HtmlAttributes(new { @class = "form-control" }))
+            </div>
+            <div class="col-auto">
+                @Html.ValidationMessageFor(model => model.SuperHero_name, "", new { @class = "text-danger" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.LabelFor(model => model.Full_name, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @(Html.Kendo().TextAreaFor(model => model.Full_name).Rows(5).Cols(100).HtmlAttributes(new { @class = "form-control" }))
+            </div>
+            <div class="col-auto">
+                @Html.ValidationMessageFor(model => model.Full_name, "", new { @class = "text-danger" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Gender_id)
+                @Html.LabelFor(model => model.Gender_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Gender_idString).BindTo(new SelectList((IEnumerable)ViewData["genderLists"], "GenderId", "GenderName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Eye_colour_id)
+                @Html.LabelFor(model => model.Eye_colour_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Eye_colour_idString).BindTo(new SelectList((IEnumerable)ViewData["colourLists"], "ColourId", "ColourName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Hair_colour_id)
+                @Html.LabelFor(model => model.Hair_colour_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Hair_colour_idString).BindTo(new SelectList((IEnumerable)ViewData["colourLists"], "ColourId", "ColourName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Skin_colour_id)
+                @Html.LabelFor(model => model.Skin_colour_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Skin_colour_idString).BindTo(new SelectList((IEnumerable)ViewData["colourLists"], "ColourId", "ColourName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Race_id)
+                @Html.LabelFor(model => model.Race_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Race_idString).BindTo(new SelectList((IEnumerable)ViewData["raceLists"], "RaceId", "RaceName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Publisher_id)
+                @Html.LabelFor(model => model.Publisher_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Publisher_idString).BindTo(new SelectList((IEnumerable)ViewData["publisherLists"], "PublisherId", "Publisher_name")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.HiddenFor(model => model.Alignment_id)
+                @Html.LabelFor(model => model.Alignment_id, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @Html.Kendo().DropDownListFor(model => model.Alignment_idString).BindTo(new SelectList((IEnumerable)ViewData["alignmentLists"], "AlignmentId", "AlignmentName")).OptionLabel("").HtmlAttributes(new { @class = "form-select", style = "width: 300px;" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.LabelFor(model => model.Height_cm, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @(Html.Kendo().NumericTextBoxFor<int>(model => model.Height_cm).HtmlAttributes(new { @class = "form-control" }))
+            </div>
+            <div class="col-auto">
+                @Html.ValidationMessageFor(model => model.Height_cm, "", new { @class = "text-danger" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.LabelFor(model => model.Weight_kg, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @(Html.Kendo().NumericTextBoxFor<int>(model => model.Weight_kg).HtmlAttributes(new { @class = "form-control" }))
+            </div>
+            <div class="col-auto">
+                @Html.ValidationMessageFor(model => model.Weight_kg, "", new { @class = "text-danger" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.LabelFor(model => model.SuperHeroActiveYesNo, htmlAttributes: new { @class = "form-label" }):
+            </div>
+            <div class="col-auto">
+                @(Html.Kendo().SwitchFor(model => model.SuperHeroActiveYesNo).Messages(c => c.Checked("Yes").Unchecked("No")).HtmlAttributes(new { @class = "form-control" }))
+            </div>
+            <div class="col-auto">
+                @Html.ValidationMessageFor(model => model.SuperHeroActiveYesNo, "", new { @class = "text-danger" })
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <section class="row">
+            <div class="col-auto">
+                @Html.DisplayNameFor(model => model.UserInfoStatusName):
+            </div>
+            <div class="col-auto">
+                <b>@Html.DisplayFor(model => model.UserInfoStatusName)</b>
+            </div>
+        </section>
+        <section class="row">
+            <br />
+        </section>
+
+
+        <div>
+            <a href="@Url.Action("Index", "TelerikMvc2ViewSuperHero", new { area = "" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;List</a>&nbsp;
+            <button class="btn btn-success" type="submit" id="ButtonSubmit">
+                <i class="bi bi-plus-square"></i>&nbsp;Submit
+            </button>
+        </div>
+    }
+</main>
+@section scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+
+    @{
+        MvcHtmlString msgHtml = new MvcHtmlString(String.Empty);
+
+        if (TempData["Msg"] != null && TempData.ContainsKey("Msg"))
+        {
+            string tempD = (string)TempData["Msg"];
+            msgHtml = new MvcHtmlString(tempD);
+        }
+    }
+    @if (!MvcHtmlString.IsNullOrEmpty(msgHtml))
+    {
+        <text>
+            <script>
+    $(document).ready(function () {
+    displayAlert("@msgHtml");
+    });
+            </script>
+        </text>
+    }
+}
+

@@ -1,0 +1,209 @@
+
+    @{
+    ViewBag.Title = "Admin Info Index";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    <br /><br />
+    </section>
+    <section class="row">
+    <table>
+    <tr>
+    <td></td>
+    <td>
+    <ul class="list-group">
+    
+    <li class="list-group-item">
+    <h5>Alignments</h5>
+    <ul>
+    <li> @Html.ActionLink("Alignments", "Index", "Alignment", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Alignments", "Index", "TelerikMvc2Alignment", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Alignments", "Index", "TelerikMvcAlignment", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Attributes</h5>
+    <ul>
+    <li> @Html.ActionLink("Attributes", "Index", "Attribute", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Attributes", "Index", "TelerikMvc2Attribute", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Attributes", "Index", "TelerikMvcAttribute", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Colours</h5>
+    <ul>
+    <li> @Html.ActionLink("Colours", "Index", "Colour", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Colours", "Index", "TelerikMvc2Colour", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Colours", "Index", "TelerikMvcColour", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Genders</h5>
+    <ul>
+    <li> @Html.ActionLink("Genders", "Index", "Gender", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Genders", "Index", "TelerikMvc2Gender", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Genders", "Index", "TelerikMvcGender", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Hero Attributes</h5>
+    <ul>
+    <li> @Html.ActionLink("Hero Attributes", "Index", "HeroAttribute", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Hero Attributes", "Index", "TelerikMvc2HeroAttribute", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Hero Attributes", "Index", "TelerikMvcHeroAttribute", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Hero Powers</h5>
+    <ul>
+    <li> @Html.ActionLink("Hero Powers", "Index", "HeroPower", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Hero Powers", "Index", "TelerikMvc2HeroPower", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Hero Powers", "Index", "TelerikMvcHeroPower", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Load User Infos</h5>
+    <ul>
+    <li> @Html.ActionLink("Load User Infos", "Index", "LoadUserInfo", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Publishers</h5>
+    <ul>
+    <li> @Html.ActionLink("Publishers", "Index", "Publisher", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Publishers", "Index", "TelerikMvc2Publisher", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Publishers", "Index", "TelerikMvcPublisher", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Races</h5>
+    <ul>
+    <li> @Html.ActionLink("Races", "Index", "Race", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Races", "Index", "TelerikMvc2Race", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Races", "Index", "TelerikMvcRace", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Super Heros</h5>
+    <ul>
+    <li> @Html.ActionLink("Super Heros", "Index", "SuperHero", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Super Heros", "Index", "TelerikMvc2SuperHero", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Super Heros", "Index", "TelerikMvcSuperHero", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Super Hero Approves</h5>
+    <ul>
+    <li> @Html.ActionLink("Super Hero Approves", "Index", "SuperHeroApprove", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Super Hero Approves", "Index", "TelerikMvc2SuperHeroApprove", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Super Hero Approves", "Index", "TelerikMvcSuperHeroApprove", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Super Hero Logs</h5>
+    <ul>
+    <li> @Html.ActionLink("Super Hero Logs", "Index", "SuperHeroLog", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Super Hero Logs", "Index", "TelerikMvc2SuperHeroLog", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Super Hero Logs", "Index", "TelerikMvcSuperHeroLog", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>Super Powers</h5>
+    <ul>
+    <li> @Html.ActionLink("Super Powers", "Index", "SuperPower", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 Super Powers", "Index", "TelerikMvc2SuperPower", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc Super Powers", "Index", "TelerikMvcSuperPower", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Infos</h5>
+    <ul>
+    <li> @Html.ActionLink("User Infos", "Index", "UserInfo", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Infos", "Index", "TelerikMvc2UserInfo", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Infos", "Index", "TelerikMvcUserInfo", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info Access Levels</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info Access Levels", "Index", "UserInfoAccessLevel", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info Access Levels", "Index", "TelerikMvc2UserInfoAccessLevel", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info Access Levels", "Index", "TelerikMvcUserInfoAccessLevel", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info Companys</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info Companys", "Index", "UserInfoCompany", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info Companys", "Index", "TelerikMvc2UserInfoCompany", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info Companys", "Index", "TelerikMvcUserInfoCompany", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info Countriess</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info Countriess", "Index", "UserInfoCountries", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info Countriess", "Index", "TelerikMvc2UserInfoCountries", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info Countriess", "Index", "TelerikMvcUserInfoCountries", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info Statuss</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info Statuss", "Index", "UserInfoStatus", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info Statuss", "Index", "TelerikMvc2UserInfoStatus", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info Statuss", "Index", "TelerikMvcUserInfoStatus", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info User Info Access Level Xrefs</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info User Info Access Level Xrefs", "Index", "UserInfoUserInfoAccessLevelXref", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info User Info Access Level Xrefs", "Index", "TelerikMvc2UserInfoUserInfoAccessLevelXref", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info User Info Access Level Xrefs", "Index", "TelerikMvcUserInfoUserInfoAccessLevelXref", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>User Info User Info Company Xrefs</h5>
+    <ul>
+    <li> @Html.ActionLink("User Info User Info Company Xrefs", "Index", "UserInfoUserInfoCompanyXref", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 User Info User Info Company Xrefs", "Index", "TelerikMvc2UserInfoUserInfoCompanyXref", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc User Info User Info Company Xrefs", "Index", "TelerikMvcUserInfoUserInfoCompanyXref", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    <li class="list-group-item">
+    <h5>View Super Heros</h5>
+    <ul>
+    <li> @Html.ActionLink("View Super Heros", "Index", "ViewSuperHero", new { area = "Admin" }, null)</li>
+    <li> @Html.ActionLink("TelerikMvc2 View Super Heros", "Index", "TelerikMvc2ViewSuperHero", new { area = "Admin" }, null)</li>
+    </ul>
+    </li>
+  
+    </ul>
+    </td>
+    </tr>
+    </table>
+    </section>
+    </main>
+  

@@ -1,0 +1,81 @@
+
+    @model MvcSuperheroes.Web.Areas.Admin.Models.HeroAttributeViewModel
+    @{
+    ViewBag.Title = "TelerikMvc2 Hero Attribute Details";
+    }
+    <main aria-labelledby="title">
+    <section class="row">
+    <h5 id="title">@ViewBag.Title</h5>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    <section class="row">
+    <br />
+    </section>
+    
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.HeroAttributeId):
+    </div>
+    <div class="col-auto">
+    <b>@Model.HeroAttributeId</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Hero_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Hero_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Attribute_id):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Attribute_id)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.Attribute_value):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.Attribute_value)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <section class="row">
+    <div class="col-auto">
+    @Html.DisplayNameFor(model => model.HeroAttributeActiveYesNo):
+    </div>
+    <div class="col-auto">
+    <b>@Html.DisplayFor(model => model.HeroAttributeActiveYesNo)</b>
+    </div>
+    </section>
+    <section class="row">
+    <br />
+    </section>
+  
+    <div>
+    <a href="@Url.Action("Index", "TelerikMvc2HeroAttribute", new { area = "Admin" })" class="btn btn-success"><i class="bi bi-arrow-bar-left"></i>&nbsp;Back&nbsp;to&nbsp;List</a>&nbsp;
+    </div>
+    </main>
+  

@@ -1,0 +1,1842 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SuperPowerXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  >
+  <SuperPowerLists>
+    <SuperPower>
+      <SuperPowerId>1</SuperPowerId>
+      <Power_name>Agility</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>2</SuperPowerId>
+      <Power_name>Accelerated Healing</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>3</SuperPowerId>
+      <Power_name>Lantern Power Ring</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>4</SuperPowerId>
+      <Power_name>Dimensional Awareness</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>5</SuperPowerId>
+      <Power_name>Cold Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>6</SuperPowerId>
+      <Power_name>Durability</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>7</SuperPowerId>
+      <Power_name>Stealth</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>8</SuperPowerId>
+      <Power_name>Energy Absorption</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>9</SuperPowerId>
+      <Power_name>Flight</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>10</SuperPowerId>
+      <Power_name>Danger Sense</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>11</SuperPowerId>
+      <Power_name>Underwater breathing</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>12</SuperPowerId>
+      <Power_name>Marksmanship</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>13</SuperPowerId>
+      <Power_name>Weapons Master</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>14</SuperPowerId>
+      <Power_name>Power Augmentation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>15</SuperPowerId>
+      <Power_name>Animal Attributes</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>16</SuperPowerId>
+      <Power_name>Longevity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>17</SuperPowerId>
+      <Power_name>Intelligence</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>18</SuperPowerId>
+      <Power_name>Super Strength</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>19</SuperPowerId>
+      <Power_name>Cryokinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>20</SuperPowerId>
+      <Power_name>Telepathy</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>21</SuperPowerId>
+      <Power_name>Energy Armor</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>22</SuperPowerId>
+      <Power_name>Energy Blasts</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>23</SuperPowerId>
+      <Power_name>Duplication</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>24</SuperPowerId>
+      <Power_name>Size Changing</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>25</SuperPowerId>
+      <Power_name>Density Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>26</SuperPowerId>
+      <Power_name>Stamina</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>27</SuperPowerId>
+      <Power_name>Astral Travel</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>28</SuperPowerId>
+      <Power_name>Audio Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>29</SuperPowerId>
+      <Power_name>Dexterity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>30</SuperPowerId>
+      <Power_name>Omnitrix</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>31</SuperPowerId>
+      <Power_name>Super Speed</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>32</SuperPowerId>
+      <Power_name>Possession</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>33</SuperPowerId>
+      <Power_name>Animal Oriented Powers</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>34</SuperPowerId>
+      <Power_name>Weapon-based Powers</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>35</SuperPowerId>
+      <Power_name>Electrokinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>36</SuperPowerId>
+      <Power_name>Darkforce Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>37</SuperPowerId>
+      <Power_name>Death Touch</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>38</SuperPowerId>
+      <Power_name>Teleportation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>39</SuperPowerId>
+      <Power_name>Enhanced Senses</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>40</SuperPowerId>
+      <Power_name>Telekinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>41</SuperPowerId>
+      <Power_name>Energy Beams</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>42</SuperPowerId>
+      <Power_name>Magic</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>43</SuperPowerId>
+      <Power_name>Hyperkinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>44</SuperPowerId>
+      <Power_name>Jump</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>45</SuperPowerId>
+      <Power_name>Clairvoyance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>46</SuperPowerId>
+      <Power_name>Dimensional Travel</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>47</SuperPowerId>
+      <Power_name>Power Sense</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>48</SuperPowerId>
+      <Power_name>Shapeshifting</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>49</SuperPowerId>
+      <Power_name>Peak Human Condition</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>50</SuperPowerId>
+      <Power_name>Immortality</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>51</SuperPowerId>
+      <Power_name>Camouflage</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>52</SuperPowerId>
+      <Power_name>Element Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>53</SuperPowerId>
+      <Power_name>Phasing</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>54</SuperPowerId>
+      <Power_name>Astral Projection</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>55</SuperPowerId>
+      <Power_name>Electrical Transport</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>56</SuperPowerId>
+      <Power_name>Fire Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>57</SuperPowerId>
+      <Power_name>Projection</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>58</SuperPowerId>
+      <Power_name>Summoning</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>59</SuperPowerId>
+      <Power_name>Enhanced Memory</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>60</SuperPowerId>
+      <Power_name>Reflexes</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>61</SuperPowerId>
+      <Power_name>Invulnerability</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>62</SuperPowerId>
+      <Power_name>Energy Constructs</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>63</SuperPowerId>
+      <Power_name>Force Fields</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>64</SuperPowerId>
+      <Power_name>Self-Sustenance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>65</SuperPowerId>
+      <Power_name>Anti-Gravity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>66</SuperPowerId>
+      <Power_name>Empathy</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>67</SuperPowerId>
+      <Power_name>Power Nullifier</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>68</SuperPowerId>
+      <Power_name>Radiation Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>69</SuperPowerId>
+      <Power_name>Psionic Powers</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>70</SuperPowerId>
+      <Power_name>Elasticity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>71</SuperPowerId>
+      <Power_name>Substance Secretion</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>72</SuperPowerId>
+      <Power_name>Elemental Transmogrification</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>73</SuperPowerId>
+      <Power_name>Technopath/Cyberpath</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>74</SuperPowerId>
+      <Power_name>Photographic Reflexes</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>75</SuperPowerId>
+      <Power_name>Seismic Power</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>76</SuperPowerId>
+      <Power_name>Animation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>77</SuperPowerId>
+      <Power_name>Precognition</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>78</SuperPowerId>
+      <Power_name>Mind Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>79</SuperPowerId>
+      <Power_name>Fire Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>80</SuperPowerId>
+      <Power_name>Power Absorption</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>81</SuperPowerId>
+      <Power_name>Enhanced Hearing</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>82</SuperPowerId>
+      <Power_name>Nova Force</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>83</SuperPowerId>
+      <Power_name>Insanity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>84</SuperPowerId>
+      <Power_name>Hypnokinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>85</SuperPowerId>
+      <Power_name>Animal Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>86</SuperPowerId>
+      <Power_name>Natural Armor</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>87</SuperPowerId>
+      <Power_name>Intangibility</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>88</SuperPowerId>
+      <Power_name>Enhanced Sight</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>89</SuperPowerId>
+      <Power_name>Molecular Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>90</SuperPowerId>
+      <Power_name>Heat Generation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>91</SuperPowerId>
+      <Power_name>Adaptation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>92</SuperPowerId>
+      <Power_name>Gliding</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>93</SuperPowerId>
+      <Power_name>Power Suit</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>94</SuperPowerId>
+      <Power_name>Mind Blast</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>95</SuperPowerId>
+      <Power_name>Probability Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>96</SuperPowerId>
+      <Power_name>Gravity Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>97</SuperPowerId>
+      <Power_name>Regeneration</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>98</SuperPowerId>
+      <Power_name>Light Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>99</SuperPowerId>
+      <Power_name>Echolocation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>100</SuperPowerId>
+      <Power_name>Levitation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>101</SuperPowerId>
+      <Power_name>Toxin and Disease Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>102</SuperPowerId>
+      <Power_name>Banish</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>103</SuperPowerId>
+      <Power_name>Energy Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>104</SuperPowerId>
+      <Power_name>Heat Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>105</SuperPowerId>
+      <Power_name>Natural Weapons</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>106</SuperPowerId>
+      <Power_name>Time Travel</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>107</SuperPowerId>
+      <Power_name>Enhanced Smell</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>108</SuperPowerId>
+      <Power_name>Illusions</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>109</SuperPowerId>
+      <Power_name>Thirstokinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>110</SuperPowerId>
+      <Power_name>Hair Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>111</SuperPowerId>
+      <Power_name>Illumination</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>112</SuperPowerId>
+      <Power_name>Omnipotent</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>113</SuperPowerId>
+      <Power_name>Cloaking</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>114</SuperPowerId>
+      <Power_name>Changing Armor</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>115</SuperPowerId>
+      <Power_name>Power Cosmic</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>116</SuperPowerId>
+      <Power_name>Biokinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>117</SuperPowerId>
+      <Power_name>Water Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>118</SuperPowerId>
+      <Power_name>Radiation Immunity</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>119</SuperPowerId>
+      <Power_name>Vision - Telescopic</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>120</SuperPowerId>
+      <Power_name>Toxin and Disease Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>121</SuperPowerId>
+      <Power_name>Spatial Awareness</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>122</SuperPowerId>
+      <Power_name>Energy Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>123</SuperPowerId>
+      <Power_name>Telepathy Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>124</SuperPowerId>
+      <Power_name>Molecular Combustion</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>125</SuperPowerId>
+      <Power_name>Omnilingualism</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>126</SuperPowerId>
+      <Power_name>Portal Creation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>127</SuperPowerId>
+      <Power_name>Magnetism</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>128</SuperPowerId>
+      <Power_name>Mind Control Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>129</SuperPowerId>
+      <Power_name>Plant Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>130</SuperPowerId>
+      <Power_name>Sonar</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>131</SuperPowerId>
+      <Power_name>Sonic Scream</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>132</SuperPowerId>
+      <Power_name>Time Manipulation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>133</SuperPowerId>
+      <Power_name>Enhanced Touch</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>134</SuperPowerId>
+      <Power_name>Magic Resistance</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>135</SuperPowerId>
+      <Power_name>Invisibility</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>136</SuperPowerId>
+      <Power_name>Sub-Mariner</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>137</SuperPowerId>
+      <Power_name>Radiation Absorption</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>138</SuperPowerId>
+      <Power_name>Intuitive aptitude</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>139</SuperPowerId>
+      <Power_name>Vision - Microscopic</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>140</SuperPowerId>
+      <Power_name>Melting</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>141</SuperPowerId>
+      <Power_name>Wind Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>142</SuperPowerId>
+      <Power_name>Super Breath</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>143</SuperPowerId>
+      <Power_name>Wallcrawling</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>144</SuperPowerId>
+      <Power_name>Vision - Night</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>145</SuperPowerId>
+      <Power_name>Vision - Infrared</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>146</SuperPowerId>
+      <Power_name>Grim Reaping</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>147</SuperPowerId>
+      <Power_name>Matter Absorption</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>148</SuperPowerId>
+      <Power_name>The Force</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>149</SuperPowerId>
+      <Power_name>Resurrection</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>150</SuperPowerId>
+      <Power_name>Terrakinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>151</SuperPowerId>
+      <Power_name>Vision - Heat</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>152</SuperPowerId>
+      <Power_name>Vitakinesis</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>153</SuperPowerId>
+      <Power_name>Radar Sense</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>154</SuperPowerId>
+      <Power_name>Qwardian Power Ring</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>155</SuperPowerId>
+      <Power_name>Weather Control</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>156</SuperPowerId>
+      <Power_name>Vision - X-Ray</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>157</SuperPowerId>
+      <Power_name>Vision - Thermal</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>158</SuperPowerId>
+      <Power_name>Web Creation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>159</SuperPowerId>
+      <Power_name>Reality Warping</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>160</SuperPowerId>
+      <Power_name>Odin Force</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>161</SuperPowerId>
+      <Power_name>Symbiote Costume</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>162</SuperPowerId>
+      <Power_name>Speed Force</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>163</SuperPowerId>
+      <Power_name>Phoenix Force</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>164</SuperPowerId>
+      <Power_name>Molecular Dissipation</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>165</SuperPowerId>
+      <Power_name>Vision - Cryo</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>166</SuperPowerId>
+      <Power_name>Omnipresent</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+    <SuperPower>
+      <SuperPowerId>167</SuperPowerId>
+      <Power_name>Omniscient</Power_name>
+      <SuperPowerActiveYesNo>1</SuperPowerActiveYesNo>
+      <CreateUserName>EARLWILKERSONJR\earlw</CreateUserName>
+      <CreateFullName>Earl L. Wilkerson Jr.</CreateFullName>
+      <CreateDate>2025-01-27T21:15:29.197</CreateDate>
+      <UpdateUserName>EARLWILKERSONJR\earlw</UpdateUserName>
+      <UpdateFullName>Earl L. Wilkerson Jr.</UpdateFullName>
+      <UpdateDate>2025-01-27T21:14:29.487</UpdateDate>
+    </SuperPower>
+  </SuperPowerLists>
+</SuperPowerXml>
